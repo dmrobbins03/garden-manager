@@ -1,0 +1,229 @@
+{
+  "name": "Bitter Orange",
+  "variety": null,
+  "category": "fruit tree",
+  "location": "In ground, by the fence",
+  "quantity": 1,
+  "method": "established",
+  "plan": {},
+  "profile": {
+    "summary": "A mature in-ground sour orange in Pasadena mostly needs deep, spaced-out irrigation through the dry season (closer together in heat waves), about 1 lb of actual nitrogen a year split between late winter and late spring, and attention to iron and zinc yellowing caused by alkaline soil and water. The other standing job is monthly checks of new flush for Asian citrus psyllid, keeping ants off the trunk, and keeping fruit and clippings on the property because of the county citrus quarantine.",
+    "seedPrep": null,
+    "sowing": "",
+    "germination": null,
+    "indoorWeeks": null,
+    "hardenOffDays": null,
+    "windows": [],
+    "daysToMaturity": null,
+    "harvestWeeks": null,
+    "harvestNotes": "UC Riverside lists the season of ripeness for both its Standard and Seville sour orange accessions as January to March at Riverside, which is the closest inland Southern California reference for Pasadena. Fruit that is green-yellow to part orange in late November is colouring up, not yet at peak. Ripe fruit is fully deep orange with a pebbled, oily rind; UC advises judging citrus by cutting and tasting one, and for sour orange that means full juice and strong aroma, since it stays sour and bitter. Citrus does not improve after picking and UC calls the tree the best place to store it; picked fruit keeps about 4 to 6 weeks refrigerated. Uses: marmalade (the main use), juice as a souring agent in marinades, sauces and drinks, peel for flavouring and candying, and blossoms for orange-flower flavouring and tea. Clip fruit with a short stem to avoid tearing the rind, then remove stems and leaves and wash fruit before it leaves the yard.",
+    "harvestSeason": {
+      "start": "01-01",
+      "end": "03-31"
+    },
+    "harvest": {
+      "steps": [
+        "From late December, cut one fully orange fruit and check that it is heavy with juice and strongly aromatic.",
+        "Pick fully coloured fruit as needed with hand pruners, wearing gloves and long sleeves because of thorns.",
+        "Leave the rest on the tree; it stores better there than in the kitchen.",
+        "If a hard freeze (mid 20s F) is forecast, pick ripe fruit first.",
+        "Strip stems and leaves and wash fruit before taking any off the property; refrigerate what is not used within a few days."
+      ],
+      "firstCutWhen": "When fruit is fully orange and a test fruit is juicy and aromatic; normally from January in inland Southern California.",
+      "takeAtMost": "No limit; take what you will use and leave the rest hanging through March.",
+      "regrowDays": null,
+      "maxCuts": null,
+      "replaceWhen": ""
+    },
+    "succession": null,
+    "fertilizer": [
+      {
+        "label": "Nitrogen",
+        "product": "Ammonium sulfate (21-0-0) or a citrus fertilizer used at an equal nitrogen rate",
+        "amount": "1 lb actual nitrogen per tree per year (UC IPM rate from the fifth year on), which is about 5 lb ammonium sulfate per year; split in three that is roughly 1.7 lb of ammonium sulfate per feeding, or 2.5 lb per feeding if only the first two dates are used.",
+        "start": "calendar",
+        "dates": [
+          "02-01",
+          "05-01",
+          "06-01"
+        ],
+        "notes": "UC IPM timing: January or February just before bloom, May, and an optional third application in June. Spread under the canopy out to the drip line, away from the trunk, and water in. Do not feed after June: late nitrogen delays colouring and roughens rind, pushes frost-tender growth, and summer and fall flush is what citrus leafminer attacks. An ammonium-based product is the better choice on alkaline soil because it slowly lowers pH. UC Master Gardeners of San Luis Obispo give a higher figure of 1.5 to 3 lb per year for mature fruiting trees; start at 1 lb and raise it only if leaves are pale overall and the crop is light."
+      },
+      {
+        "label": "Micronutrients (zinc and iron)",
+        "product": "Liquid chelated micronutrient foliar spray containing zinc and iron; or zinc sulfate or iron sulfate applied to the soil",
+        "amount": "Per product label; UC gives no home-garden rate.",
+        "start": "calendar",
+        "dates": [
+          "03-15"
+        ],
+        "notes": "Only needed if new leaves show yellowing between green veins. UC IPM says to spray chelated micronutrients in spring as new growth emerges; spray when the spring flush leaves are partly expanded and repeat on a later flush if symptoms persist. Iron deficiency is expected in citrus where soil pH is above about 7.5 and is worse in cold, wet or over-irrigated soil, so lengthen the irrigation interval before reaching for products. Soil sulfur works slowly and does not work in soils high in calcium carbonate. Avoid trunk injections."
+      }
+    ],
+    "water": "Water deeply and infrequently, wetting soil from a few feet out from the trunk to just past the drip line to a depth of at least 2 feet, and let the top several inches dry before the next irrigation. UC IPM's figure for hot-summer areas is about every 7 to 10 days in midsummer, totalling 4 to 6 inches of water a month; a mature tree on drip can use 45 to 60 gallons a day in peak heat. Before several days above 95 to 100 F, give a deep irrigation at least a day ahead, and during the heat check soil every 3 to 4 days. Spring and fall intervals stretch to roughly two to three weeks. From December through February rely on rain and irrigate only after about three to four dry weeks; Santa Ana wind events in fall and winter dry the soil quickly and count as dry spells. Keep water off the trunk and never let the root crown stay wet, since overwatering leads to root and crown rot and worsens iron chlorosis. With hard alkaline tap water, occasional longer irrigations help push salts below the root zone (Unverified: no page opened covered leaching for home citrus).",
+    "watering": [
+      {
+        "start": "03-01",
+        "end": "04-30",
+        "everyDays": [
+          14,
+          21
+        ],
+        "amount": "Deep soak to at least 2 ft across the area under the canopy",
+        "notes": "Skip when rain has wetted the soil. Even moisture from bloom until fruit is about 1 inch across matters most for fruit set. Interval from University of Arizona table; not a UC figure."
+      },
+      {
+        "start": "05-01",
+        "end": "06-30",
+        "everyDays": 14,
+        "amount": "Deep soak to at least 2 ft",
+        "notes": "Shorten toward 10 days on sandy soil or in early heat. Interval from University of Arizona table."
+      },
+      {
+        "start": "07-01",
+        "end": "09-30",
+        "everyDays": [
+          7,
+          10
+        ],
+        "amount": "About 4 to 6 inches of water per month in total",
+        "notes": "UC IPM figure for hot-summer climates. Deep-water a day before a forecast run above 95 to 100 F and check soil every 3 to 4 days during it."
+      },
+      {
+        "start": "10-01",
+        "end": "11-30",
+        "everyDays": [
+          14,
+          21
+        ],
+        "amount": "Deep soak to at least 2 ft",
+        "notes": "Use the short end during Santa Ana winds and fall heat; stop once steady rain arrives. Interval from University of Arizona table."
+      }
+    ],
+    "sun": "Full sun, about 8 hours a day. Trunk and scaffold bark exposed by pruning or leaf loss will sunburn; paint exposed bark with white interior latex diluted 50:50 with water.",
+    "spacing": "Standard sour orange reaches about 20 ft tall with a similar spread (range under 10 ft to 30 ft), so this tree is near full size. Standard citrus needs up to 15 ft of clear space; keep branches from touching the fence, structures or other plants, which also denies ants a bridge into the canopy.",
+    "soil": "Citrus prefers well-drained soil at about pH 6.5 to 7 (neutral to slightly acidic). Sour orange tolerates a range of soils, some alkalinity and less than ideal drainage better than most citrus, but still shows micronutrient deficiency at high pH. In Pasadena's alkaline soil: use ammonium-based nitrogen, keep 2 to 3 inches of composted mulch over the root zone but 6 inches clear of the trunk, avoid overwatering, and treat iron or zinc yellowing with chelated foliar sprays rather than trying to change the pH of the whole root zone.",
+    "frostTenderBelowF": 27,
+    "heatStressAboveF": 95,
+    "pests": [
+      "Asian citrus psyllid and huanglongbing (HLB): all of Los Angeles County is under citrus quarantine. Check new flush monthly from spring through fall for small mottled brown adults feeding head-down, yellow nymphs with white waxy tubules, and twisted or notched new leaves. HLB shows as blotchy yellow mottling that is not symmetrical across the leaf midrib, often on one limb, with small lopsided bitter fruit; it has no cure. Report suspect trees to the CDFA Exotic Pest Hotline, 1-800-491-1899, and cooperate with any CDFA treatment or removal. Do not move citrus plants, leaves or clippings off the property; fruit may leave only washed and free of stems and leaves, and the county asks residents not to take or send fruit out of the area at all.",
+      "Ants (Argentine ant): they farm honeydew from psyllid nymphs, scales and mealybugs and drive off their natural enemies. Put enclosed liquid bait stations or ant stakes at the base of the tree, or band the trunk with a sticky barrier 2 to 6 inches wide over a protective wrap and check it every week or two; prune any branch touching the fence, ground or other plants.",
+      "Citrus leafminer: silvery winding mines and curled new leaves, mainly on summer and fall flush. A mature tree tolerates it with negligible effect; do not spray and do not cut off mined leaves. Limit pruning of live wood to once a year, remove water sprouts, and give no nitrogen in summer or fall.",
+      "Scales (brown soft scale, cottony cushion scale, California red scale): usually kept down by parasites and predators in Southern California when ants are controlled and broad-spectrum sprays and dust are avoided. If twigs are encrusted, spray horticultural oil with full coverage in late spring or summer, never below 32 F or above 90 F, and irrigate first in warm weather.",
+      "Phytophthora root rot and gummosis: gum oozing from bark near the soil line, thinning yellow canopy, wilting that does not recover after irrigation. Keep sprinklers and emitters away from the trunk, water at the drip line, never bury the bud union or root crown in soil or mulch, and let soil dry between irrigations. If found early, pull soil back to the top of the main roots and let the crown dry.",
+      "Sunburn and heat: fruit and bark on the south and west sides scorch in 95 to 105 F spells, and underwatered trees carry small fruit that burns more easily. Deep-water before heat, keep the canopy dense on the west side, and whitewash exposed bark. After heat damage leave scorched leaves in place and delay pruning until regrowth shows what is dead.",
+      "Iron and zinc deficiency (alkaline soil): yellow new leaves with green veins; symmetrical patterns distinguish it from HLB mottle. See the micronutrient rule and reduce irrigation frequency in cool weather.",
+      "Frost: rare in Pasadena. Citrus trees are generally damaged below about 24 F and fruit below about 26 F; keep soil moist before a cold night, and wait until late spring to prune any frost-killed wood.",
+      "Fruit drop and splitting: sharp swings to hot dry weather, as in Santa Ana events, can cause drop and split rinds; steady soil moisture reduces both."
+    ],
+    "companions": [],
+    "avoidNear": [],
+    "notes": "Cultivar: unknown. This profile is written for the species and the common or standard sour orange ('Seville' type), which UC Riverside describes as a large, vigorous, cold-tolerant tree with medium-large round fruit, a depressed apex, a pebbled dark orange rind and seedy, bitter, acidic flesh. Identification cues for common sour orange: leaf stalks with a broad wing, longer than those of sweet orange; a rough, fairly thick, bitter rind that turns deep reddish orange; very sour juice with many seeds and a hollow centre at full size; a more upright, compact crown than sweet orange; long but flexible thorns of 1 to 3 inches. 'Bouquet de Fleurs' differs by being a small spreading tree with small rounded leaves on short wingless stalks, thornless twigs and smaller fruit. Thorns: wear gloves and eye protection; Spanish Seville selections are reported to be comparatively thornless, and thorns are fewer on mature wood. Pruning: not required for production. Do structural work once a year in late winter to spring, around bloom or just after fruit set, which in practice means after the January to March harvest; minor trimming any time, but nothing substantial in late summer or fall because regrowth is frost-tender and attracts leafminer. Whitewash any bark newly exposed to sun. Keep clippings on site (quarantine). Suckers: remove shoots arising below the bud union as they appear. Sour orange is itself a widely used rootstock, so an old yard tree may be a rootstock that outgrew a lost scion or a seedling; if so there is no union and all growth is the same. Frost figure: 27 F is the species tolerance given by the Arizona State University plant library; UC IPM gives general citrus thresholds of about 26 F for fruit and 24 F for trees; Four Winds Growers conservatively says to protect its Seville trees below 32 F. Heat figure: 95 F is the point at which UC advises deep watering ahead of a multi-day heat spike. Unverified: that this tree is the standard Seville type rather than another sour orange or a bittersweet form. Unverified: whether the tree is grafted, a seedling or a former rootstock. Unverified: whether the address lies inside an HLB quarantine zone (stricter than the countywide psyllid quarantine); check the CDFA quarantine map before moving any fruit. Unverified: how long ripe sour oranges hold on the tree past March; no opened source gave a figure. Unverified: Chinotto identification cues (page not opened). Unverified: March 15 as the micronutrient spray date; sources say only spring as new growth emerges. Unverified: spring, early summer and fall irrigation intervals come from a University of Arizona desert schedule, and the guidance to skip irrigation in December to February unless three to four weeks pass without rain is adapted from that table's 21 to 30 day winter interval; no UC page opened gave a seasonal schedule for Southern California citrus. Unverified: salt leaching for hard tap water. Unverified: a nitrogen rate specific to a 15 to 20 ft tree; UC IPM's 1 lb figure is its top rate for trees five years and older, and another UC Master Gardener page gives 1.5 to 3 lb. Unverified: exact page titles for UC IPM Pest Note pn74133 and the ASU plant library page, which were opened but did not expose a title.",
+    "sources": [
+      {
+        "title": "Standard sour orange | Givaudan Citrus Variety Collection at UCR",
+        "url": "https://citrusvariety.ucr.edu/crc628"
+      },
+      {
+        "title": "Seville sour orange | Givaudan Citrus Variety Collection at UCR",
+        "url": "https://citrusvariety.ucr.edu/crc3856"
+      },
+      {
+        "title": "Bouquet de Fleurs sour orange | Givaudan Citrus Variety Collection at UCR",
+        "url": "https://citrusvariety.ucr.edu/crc571"
+      },
+      {
+        "title": "Fertilizing Citrus (UC IPM, Home and Landscape)",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/fertilizing-citrus/"
+      },
+      {
+        "title": "Cultural Tips for Growing Citrus (UC IPM, Home and Landscape)",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-citrus/"
+      },
+      {
+        "title": "Watering Avocados and Citrus / Home and Landscape / UC Statewide IPM Program (UC IPM)",
+        "url": "https://ipm.ucanr.edu/PMG/GARDEN/FRUIT/CULTURAL/citruswatering.html"
+      },
+      {
+        "title": "Training, Pruning, and Thinning Citrus (UC IPM, Home and Landscape)",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/training-pruning-and-thinning-citrus/"
+      },
+      {
+        "title": "Iron Deficiency (UC IPM, Home and Landscape)",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/iron-deficiency/"
+      },
+      {
+        "title": "Asian Citrus Psyllid and Huanglongbing Disease / Home and Landscape / UC Statewide IPM Program (UC IPM)",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/asian-citrus-psyllid-and-huanglongbing-disease/"
+      },
+      {
+        "title": "Asian Citrus Psyllid and HLB (Los Angeles County Agricultural Commissioner/Weights and Measures)",
+        "url": "https://acwm.lacounty.gov/asian-citrus-psyllid-and-hlb/"
+      },
+      {
+        "title": "Citrus Leafminer (UC IPM Pest Notes)",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/citrus-leafminer/"
+      },
+      {
+        "title": "Scales (UC IPM Pest Notes)",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/scales/"
+      },
+      {
+        "title": "Phytophthora root and crown rot Pest Note, pn74133 (UC IPM; exact title not captured)",
+        "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn74133.html"
+      },
+      {
+        "title": "Ant Control for Insect Pests on Citrus (UC ANR, Pests in the Urban Landscape)",
+        "url": "https://ucanr.edu/blog/pests-urban-landscape/article/ant-control-insect-pests-citrus"
+      },
+      {
+        "title": "Frost Protection for Citrus (UC ANR, The Real Dirt)",
+        "url": "https://ucanr.edu/blog/real-dirt/article/frost-protection-citrus-1"
+      },
+      {
+        "title": "Answers to frequently asked questions about Citrus | Cooperative Extension Ventura County",
+        "url": "https://ucanr.edu/county/cooperative-extension-ventura-county/answers-frequently-asked-questions-about-citrus"
+      },
+      {
+        "title": "Citrus Cultural Practices (UC Master Gardeners of San Luis Obispo County)",
+        "url": "https://www.ucanr.edu/node/129787"
+      },
+      {
+        "title": "Citrus (UC Marin Master Gardeners)",
+        "url": "https://ucanr.edu/node/152247"
+      },
+      {
+        "title": "Citrus Culture Information: For the Homeowner in Southern California (Tom Shea, UC Cooperative Extension)",
+        "url": "https://ucanr.edu/media/244319"
+      },
+      {
+        "title": "When there are summer heat spikes, trees need more water (UC ANR)",
+        "url": "https://ucanr.edu/node/114995"
+      },
+      {
+        "title": "Irrigating Citrus Trees | UA Cooperative Extension",
+        "url": "https://extension.arizona.edu/publication/irrigating-citrus-trees"
+      },
+      {
+        "title": "Tips on Growing Citrus- Grow Citrus in Pots or in the Ground (Four Winds Growers)",
+        "url": "https://www.fourwindsgrowers.com/pages/growing-citrus"
+      },
+      {
+        "title": "Seville Sour Orange Tree- Essential for English Marmalade (Four Winds Growers)",
+        "url": "https://www.fourwindsgrowers.com/products/seville-sour-orange-tree"
+      },
+      {
+        "title": "Sour Orange (Morton, J. 1987, Fruits of Warm Climates)",
+        "url": "https://hort.purdue.edu/newcrop/morton/sour_orange.html"
+      },
+      {
+        "title": "Citrus aurantium (Arizona State University landscape plant library)",
+        "url": "https://www.asu.edu/lib/camartin/plants/Plant%20html%20files/citrusaurantium.html"
+      },
+      {
+        "title": "McNeil citrus guide (UC ANR hosted PDF; rootstock tolerance notes on sour orange)",
+        "url": "https://ucanr.edu/sites/default/files/2025-07/mc%20neil%20citrus%20guide_1.pdf"
+      }
+    ]
+  }
+}
