@@ -214,7 +214,7 @@ cut("""  function loadWeather() {""", """</script>
     try { G = S.build({ site: store.site, plantings: plantingList() }, T); }
     catch (e) { say('The schedule could not be worked out: ' + e.message, true); return; }
     site = store.site || {};
-    renderMast(); renderTasks(); renderCalendar(); renderPlantings(); renderTimeline(); renderFeeding(); renderWx(); renderRequests();
+    renderMast(); renderTasks(); renderCalendar(); renderPlantings(); renderTimeline(); renderFeeding(); renderPests(); renderWx(); renderRequests();
     $('foot').textContent = store.loaded ? 'Your garden data is saved with this page. Changes show here straight away, on any device.' : '';
   }
   function plantingList() {

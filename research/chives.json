@@ -1,0 +1,187 @@
+{
+ "name": "Chives",
+ "variety": null,
+ "category": "herb",
+ "location": "AeroGarden (indoor counter)",
+ "quantity": 2,
+ "method": "direct-sow",
+ "plan": {
+  "sowDate": "2026-11-30",
+  "transplantDate": null
+ },
+ "profile": {
+  "summary": "Common chives (Allium schoenoprasum) are a slow-to-start perennial that you cut and that grows back. In an AeroGarden they are slow to sprout and slow early on, then can be cut over and over for months. Keep the light low and close to them, and stop taller neighbors from shading them.",
+  "seedPrep": null,
+  "sowing": "Sow in the pre-made peat seed pods at about 1/4 in deep (seed-house figure). Put several seeds in each pod and thin to 3-4 seedlings per pod (Johnny's plug guidance). Cover the pods loosely with the grow domes until they sprout. Germination goes best at 65-70°F (60-70°F ideal; at least 45°F). Run the LED on the herb setting (AeroGarden default 17 h/day) with the light hood at its lowest position.",
+  "germination": {
+   "days": [
+    7,
+    15
+   ],
+   "soilTempF": [
+    60,
+    70
+   ],
+   "notes": "Johnny's: 7-14 days at 65-70°F. Botanical Interests: 10-15 days, soil ideally 60-70°F, minimum 45°F. Simply Hydroponics: 8-10 days, 16-22°C range, fastest at 21°C. AeroGarden calls chives slow germinators and lets you claim a refund on pods that have not sprouted after 21 days."
+  },
+  "indoorWeeks": null,
+  "hardenOffDays": null,
+  "windows": [
+   {
+    "type": "direct-sow",
+    "start": "01-01",
+    "end": "12-31"
+   }
+  ],
+  "daysToMaturity": {
+   "days": [
+    75,
+    85
+   ],
+   "from": "sow"
+  },
+  "harvestWeeks": 26,
+  "harvestNotes": "AeroGarden says most plants are ready in 4-6 weeks and keep producing for up to 6 months, but chives start slowly. Johnny's gives 75-85 days from seed to maturity. Make the first cut once the leaves are about 6 in (15 cm) tall. Cut leaves before the plant flowers. Simply Hydroponics says common chive plants are usually replaced about every 2 years, so a pod may produce well past 26 weeks.",
+  "harvestSeason": null,
+  "harvest": {
+   "steps": [
+    "Use clean scissors to cut the outer leaves (spears) about 2 in (5 cm) above the pod.",
+    "Take at most 1/3 of the clump at a time (AeroGarden rule for all its plants).",
+    "Pinch off flower buds as they appear to keep the leaves tender.",
+    "After cutting, lower the light hood back to 1-2 in above the tallest plants."
+   ],
+   "firstCutWhen": "Leaves are at least 6 in (15 cm) tall, roughly 75-85 days after sowing",
+   "takeAtMost": "1/3 of the plant per cut (AeroGarden). Hydroponic growers cut 1/3-2/3, leaving 5 cm (2 in) above the base.",
+   "regrowDays": [
+    21,
+    56
+   ],
+   "replaceWhen": "Replace when the clump weakens, gets woody, or regrowth slows a lot. As a reference, common chive plants are typically replaced about every 2 years (Simply Hydroponics)."
+  },
+  "succession": null,
+  "fertilizer": [
+   {
+    "label": "AeroGarden plant food (whole bowl)",
+    "product": "TPS Liquid Plant Food - Aeroponics & Hydroponics",
+    "amount": "2 tsp (about 10 mL) per feeding for a 6-pod system, per the TPS label",
+    "start": "sow",
+    "offsetDays": 0,
+    "everyDays": 14,
+    "until": "harvest-end",
+    "notes": "TPS label: 6-pod system, 2 tsp every 2 weeks. This one task covers the whole AeroGarden bowl (cilantro and chives share it), so cilantro has no separate feeding tasks."
+   },
+   {
+    "label": "Full water change (whole bowl)",
+    "product": "Fresh water + TPS Liquid Plant Food",
+    "amount": "Empty, rinse and refill to the fill line, then add 2 tsp TPS",
+    "start": "sow",
+    "offsetDays": 28,
+    "everyDays": 28,
+    "until": "harvest-end",
+    "notes": "AeroGarden FAQ: every 4-6 weeks; resets pH, which hard Pasadena tap water pushes up. A 50/50 distilled/tap mix helps. When this lands on a feeding day, the fresh 2 tsp is that feeding."
+   }
+  ],
+  "water": "Keep the reservoir filled to the 'Fill To Here' line and never above it. The Harvest alerts you when the water falls more than halfway below the line. Every 4-6 weeks (AeroGarden FAQ; the Bounty manual says monthly), empty the bowl and refill with fresh water and nutrients. This also resets pH. Clean and sanitize the bowl between plantings. Municipal tap water works for most plants. Distilled or RO water may give better results. Do not use softened water or well water.",
+  "watering": [
+   {
+    "start": "01-01",
+    "end": "12-31",
+    "everyDays": [
+     2,
+     4
+    ],
+    "amount": "Top up the AeroGarden bowl to the fill line (whole bowl)",
+    "notes": "Covers the whole bowl, cilantro included. Unverified interval: no source gives a check frequency; act sooner on the unit's low-water alert."
+   }
+  ],
+  "sun": "Use the herb light program (AeroGarden default 17 h/day). Chives need at least 14 h of light a day. Keep the light hood on its lowest setting, 1-2 in above the plants, until the chives are thriving. Raising the hood for basil or dill starves chives of light.",
+  "spacing": "2 pods in the unit. Chives are short, so put them on the outer edge, where taller herbs such as cilantro, basil and dill don't shade them. Trim neighboring plants so the chives get full light. Cover empty slots with plant spacers to cut algae.",
+  "soil": "Hydroponic, no soil. Target pH 6.0-6.5 and EC 1.2-2.2 mS/cm; one hydroponics source narrows EC to 1.8-2.0. Pasadena's hard, alkaline tap water raises solution pH (OSU: water above 75 ppm alkalinity raises pH, so check pH more often). Fixes: do regular full rinse-and-refills; use distilled or RO water, which AeroGarden says may give better results; or lower pH with a small amount of acid (phosphoric or citric acid, or vinegar) if you are testing. Do not use softened water.",
+  "frostTenderBelowF": 50,
+  "heatStressAboveF": 80,
+  "pests": [
+   "Algae - harmless (AeroGarden). Fill empty holes with the unit's spacers to block light; scrub the bowl with hot water and vinegar at each rinse-and-refill.",
+   "Fungus gnats - larvae live in constantly wet media. Let sponge tops dry a little, wipe up spills, and catch adults on a yellow card brushed with Tanglefoot instead of plastic traps. If they persist, Bti (Gnatrol, Mosquito Bits), a biological that only hits gnat larvae, about every 5 days.",
+   "Onion thrips - main chive pest in hydroponics. Check leaves for silvery streaks, rinse or wipe the foliage, and cut off heavily damaged leaves.",
+   "Aphids - rinse them off or wipe the leaves.",
+   "Root rot (Pythium and similar) - brown, soft roots, wilting or tip burn. Worse with low oxygen, root-zone temperatures outside about 68-72°F, overfeeding and stress. Prevent with regular water changes and a vinegar scrub of the bowl; hydrogen peroxide (breaks down to water and oxygen) to sanitize if it appears."
+  ],
+  "companions": [
+   "Other short herbs that grow at a similar pace in the same unit"
+  ],
+  "avoidNear": [
+   "Fast, tall herbs (basil, dill, cilantro) in the pods next to them, unless kept trimmed so they don't shade the chives"
+  ],
+  "notes": "Variety unknown; assumed common chives (Allium schoenoprasum), not garlic chives (A. tuberosum). Room temperature: AeroGarden's ideal is 65-76°F. Simply Hydroponics says chives grow fastest at about 19°C (66°F), slow below 10°C (50°F), and above 27°C (80°F) leaf growth is held back and flowering is promoted. Unverified: TPS 'Liquid Plant Food - Aeroponics & Hydroponics' N-P-K; no retailer page opened gave the ratio (listings say N, P, K, calcium, magnesium and trace minerals; tpsnutrients.com could not be loaded). Read the bottle label for the guaranteed analysis. TPS label (confirmed by David): 2 tsp every 2 weeks for a 6-pod system. Shared-bowl feeding, water-change and top-up tasks live on this planting. Unverified: regrowDays [21, 56] is Simply Hydroponics' re-cut interval for garlic chives; for common chives it says only 'several weeks'. Unverified: harvestWeeks 26 is AeroGarden's general 'up to 6 months'; chives may last much longer. Unverified: seeds per pod ('several seeds, thin to 3-4 seedlings' is Johnny's plug-tray guidance). Unverified: the reservoir check interval; onion thrips and aphid treatments specific to indoor chives were not confirmed.",
+  "sources": [
+   {
+    "title": "AeroGarden blog - Chives thrive with patience and light",
+    "url": "https://www.aerogarden.com/blog/chives-thrive-with-patience-and-light/"
+   },
+   {
+    "title": "AeroGarden FAQs (Scotts Miracle-Gro help center)",
+    "url": "https://scottsmiraclegro.com/en-us/support/help-center/aerogardenfaqs.html"
+   },
+   {
+    "title": "AeroGarden - How it works",
+    "url": "https://scottsmiraclegro.com/en-us/learn/gardening/indoor-gardening/how-it-works.html"
+   },
+   {
+    "title": "AeroGarden Italian Herbs Seed Pod Kit (general kit setup)",
+    "url": "https://scottsmiraclegro.com/en-us/brands/aerogarden/products/seed-kits/italian-herbs-seed-pod-kit/806507-0208.html"
+   },
+   {
+    "title": "AeroGarden Harvest Elite / 360 / Slim Instruction Guide (PDF)",
+    "url": "https://www.williams-sonoma.com/netstorage/pdf/AeroGarden-Harvest-Elite-Harvest-Elite-360-Harvest-Elite-Slim-Instruction-Guide.pdf"
+   },
+   {
+    "title": "AeroGarden Bounty manual, p.6 (pruning, water, nutrients)",
+    "url": "https://www.manualslib.fr/manual/94731/Aerogarden-Bounty.html?page=6"
+   },
+   {
+    "title": "TPS Nutrients Liquid Plant Food for AeroGarden/IDOO, 8 oz (desertcart listing, 1 tsp/gal)",
+    "url": "https://www.desertcart.nz/products/505418971-liquid-plant-food-for-use-in-aerogarden-idoo-and-hydroponic"
+   },
+   {
+    "title": "TPS Liquid Plant Food for AeroGarden, 8 fl oz/250 mL (eBay listing, 1 tsp/gal)",
+    "url": "https://www.ebay.com/itm/177825090748"
+   },
+   {
+    "title": "TPS Nutrients Liquid Plant Food, Hydroponics, 8 oz (Walmart)",
+    "url": "https://www.walmart.com/ip/Liquid-Plant-Food-for-use-in-AeroGarden-IDOO-and-Hydroponic-Growing-Systems-Liquid-Fertilizer-8-oz-250mL/3543671952"
+   },
+   {
+    "title": "Johnny's - Chives Key Growing Information",
+    "url": "https://johnnyseeds.com/growers-library/herbs/chives/chives-key-growing-information.html"
+   },
+   {
+    "title": "Johnny's - Dolores Chive Seed",
+    "url": "https://www.johnnyseeds.com/herbs/chives/standard-chives/dolores-chive-seed-3290.11.html"
+   },
+   {
+    "title": "Botanical Interests - Common Chives Seeds",
+    "url": "https://www.botanicalinterests.com/product/Common-Chives-Seeds"
+   },
+   {
+    "title": "Simply Hydroponics - Hydroponic Chives",
+    "url": "https://www.simplyhydro.com/?p=9092"
+   },
+   {
+    "title": "Hydro Experts - Nominal EC and pH Values for Hydroponic Crops",
+    "url": "https://www.hydroexperts.com.au/buying/resource-library/nominal-ec-and-ph-values-for-hydroponic-crops"
+   },
+   {
+    "title": "Oklahoma State Extension - Electrical Conductivity and pH Guide for Hydroponics",
+    "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html"
+   },
+   {
+    "title": "UC IPM Pest Notes - Fungus Gnats",
+    "url": "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7448.html"
+   },
+   {
+    "title": "CSU PlantTalk - Root Disease Problems and Management in Hydroponic Systems",
+    "url": "https://planttalk.colostate.edu/topics/miscellaneous/2043-root-disease-problems-management-hydroponic-systems/"
+   }
+  ]
+ }
+}

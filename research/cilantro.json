@@ -1,0 +1,151 @@
+{
+ "name": "Cilantro",
+ "variety": null,
+ "category": "herb",
+ "location": "AeroGarden (indoor counter)",
+ "quantity": 4,
+ "method": "direct-sow",
+ "plan": {
+  "sowDate": "2026-11-30",
+  "transplantDate": null
+ },
+ "profile": {
+  "summary": "Cool-season annual herb grown for leaves. It bolts soon after reaching harvest size, so in a countertop hydroponic unit, treat each pod as a short crop: cut it a couple of times, then replace it and stagger resowing for a steady supply.",
+  "seedPrep": null,
+  "sowing": "Optional: gently crack each round husk (it holds two seeds) just before sowing; split seed germinates slightly faster (Johnny's). No soaking needed. Press several seeds into each sponge hole; soil depth guidance is 1/4-1/2 in (Johnny's, Texas A&M). Use cool water (a 50/50 distilled/tap mix suits hard water) with plant food at start-up. Domes on, light hood at its lowest. Ideal germination temperature 65-70°F (Johnny's).",
+  "germination": {
+   "days": [
+    5,
+    15
+   ],
+   "soilTempF": [
+    55,
+    70
+   ],
+   "notes": "AeroGarden gives 5-15 days for herbs; Johnny's 7-10 days at 65-70°F. Leave domes on until seedlings nearly touch them. White fuzz on sponges is likely a harmless fungus (AeroGarden)."
+  },
+  "indoorWeeks": null,
+  "hardenOffDays": null,
+  "windows": [
+   {
+    "type": "direct-sow",
+    "start": "01-01",
+    "end": "12-31"
+   }
+  ],
+  "daysToMaturity": {
+   "days": [
+    45,
+    70
+   ],
+   "from": "sow"
+  },
+  "harvestWeeks": 3,
+  "harvestNotes": "First leaf cut 45-70 days after seeding (Texas A&M) or 6-8 weeks after germination (Johnny's). Usually two cuts, the second 10-14 days after the first, then it bolts (Johnny's). Leaves are most flavorful young (Oregon State). Bolting ends the leaf harvest.",
+  "harvestSeason": null,
+  "harvest": {
+   "steps": [
+    "Cut outer leaves once they are 4-6 in long, or cut the whole plant 1-2 in above the sponge.",
+    "Prune just above a new leaf set and spread harvests evenly across the garden.",
+    "Keep plants an inch or two below the light hood.",
+    "Snip any central stalk as soon as it starts to stretch upward."
+   ],
+   "firstCutWhen": "Leaves 4-6 in long, about 6-8 weeks after germination",
+   "takeAtMost": "One-third of the plant per harvest (AeroGarden herb rule), unless doing a final whole-plant cut",
+   "regrowDays": [
+    10,
+    14
+   ],
+   "maxCuts": 2,
+   "replaceWhen": "Plant bolts (central stalk elongates, leaves turn ferny and fine), or after the second cut"
+  },
+  "succession": {
+   "everyDays": 21,
+   "notes": "Johnny's: sow every 2-3 weeks for continuous leaf harvest. With 4 pods, replant 1-2 pods every ~3 weeks rather than all at once. Bolting triggers: heat (Texas A&M: above 85°F) and long days (WSU: long-day plant, flowers above 12 hrs). Keep the unit away from heat sources and warm windows."
+  },
+  "fertilizer": [],
+  "water": "Keep the reservoir near the fill line and top up any time; if it runs dry the pump and light shut off. Pasadena water is very hard (~12.9 gr/gal); AeroGarden suggests a 50/50 distilled/tap mix for hard water. Never use softened or well water. Empty, rinse and refill with fresh water and plant food every ~4 weeks (AeroGarden FAQ: 4-6). Sanitize the bowl between plantings with 1/4 cup bleach or 5 cups white vinegar, circulate 5 min, rinse well.",
+  "watering": [],
+  "sun": "AeroGarden runs a 15-17 hr light cycle. Cilantro is a long-day plant (flowers above 12 hrs, WSU). Unverified: whether a shorter LED cycle (12-14 hrs) delays bolting indoors without cutting yield.",
+  "spacing": "4 pods; cilantro is taller and bushier than chives, so put it in the center/back. Thin when seedlings are ~2 in tall by snipping extras at the base. Prune fast neighbors so they don't shade it.",
+  "soil": "Hydroponic, peat sponges over the reservoir. Target pH 5.5-6.5; no cilantro-specific EC found (basil 1.0-1.6, parsley 1.8-2.2). Water alkalinity above 75 ppm pushes solution pH up (Oklahoma State), so check pH more often or use RO/distilled water; fresh refills reset pH.",
+  "frostTenderBelowF": 50,
+  "heatStressAboveF": 85,
+  "pests": [
+   "Algae in the reservoir/on sponges - harmless (AeroGarden). Fill empty holes with spacers to block light; scrub with hot water and vinegar at water changes.",
+   "White fuzz on sponges - likely beneficial fungus, fades as plants grow (AeroGarden).",
+   "Fungus gnats/shore flies - drawn to wet media and algae. Let sponge tops dry a little, don't overfeed, remove debris; catch adults on a yellow card brushed with Tanglefoot instead of plastic traps. Bti (biological, larvae only) if they persist (UW-Madison).",
+   "Aphids, whitefly, mites - inspect leaf undersides; rinse off with a spray of water, or wipe with a damp cloth. Plain insecticidal soap only as a last resort.",
+   "Root rot from warm, stagnant water (unverified) - monthly water changes, cool water, and a vinegar scrub of the bowl."
+  ],
+  "companions": [],
+  "avoidNear": [],
+  "notes": "Variety unknown; slow-bolting types such as 'Leisure' or 'Slow Bolt' extend harvest (Utah State, Johnny's). Feeding (TPS, 2 tsp every 2 weeks for the 6-pod bowl), water changes and reservoir top-ups are scheduled on Chives because the AeroGarden bowl is shared. Unverified: TPS N-P-K. Unverified: harvestWeeks 3 derived from Johnny's two cuts 10-14 days apart. Unverified: 50/85°F thresholds are Texas A&M outdoor figures; Utah State suggests keeping indoor cilantro below 75°F, so a cooler counter is better. Companions: no sources for in-unit companions.",
+  "sources": [
+   {
+    "title": "AeroGarden FAQs (Scotts Miracle-Gro Help Center)",
+    "url": "https://scottsmiraclegro.com/support/help-center/aerogardenfaqs.html"
+   },
+   {
+    "title": "Harvest 2.0 Setup Guide (Scotts Miracle-Gro / AeroGarden)",
+    "url": "https://scottsmiraclegro.com/en-us/learn/gardening/harvest-2-setup-guide.html"
+   },
+   {
+    "title": "AeroGarden Seed Pod Kit Instruction Guide (PDF)",
+    "url": "https://www.williams-sonoma.com/netstorage/pdf/AeroGarden-Seed-Pod-Kit-Instruction-Guide.pdf"
+   },
+   {
+    "title": "Indoor Gardening 101: Plant Food is Love (AeroGarden blog)",
+    "url": "https://www.aerogarden.com/blog/indoor-gardening-101-plant-food-is-love/"
+   },
+   {
+    "title": "What To Expect From AeroGarden Plants (AeroGarden blog)",
+    "url": "https://www.aerogarden.com/blog/what-to-expect-from-aerogarden-plants/"
+   },
+   {
+    "title": "Cilantro (Coriander) - Key Growing Information (Johnny's)",
+    "url": "https://www.johnnyseeds.com/growers-library/herbs/cilantro-coriander/cilantro-coriander-key-growing-information.html"
+   },
+   {
+    "title": "Cilantro Production (Johnny's PDF 8306)",
+    "url": "https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dwd4559419/assets/information/8306-cilantro-production.pdf"
+   },
+   {
+    "title": "Cilantro E-277 (Texas A&M AgriLife Extension)",
+    "url": "https://aggie-horticulture.tamu.edu/vegetable/wp-content/uploads/sites/10/2010/10/E-277_cilantro.pdf"
+   },
+   {
+    "title": "Cilantro/Coriander in the Garden (Utah State Extension)",
+    "url": "https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden.php"
+   },
+   {
+    "title": "How to grow cilantro for leaves - or coriander seeds (Oregon State Extension)",
+    "url": "https://extension.oregonstate.edu/news/how-grow-cilantro-leaves-or-coriander-seeds"
+   },
+   {
+    "title": "Day Length & Vegetable Gardens (WSU Extension PDF)",
+    "url": "https://wpcdn.web.wsu.edu/extension/uploads/sites/57/2020/04/04-27-12_Day-Length-Vegetable-Gardens.pdf"
+   },
+   {
+    "title": "Electrical Conductivity and pH Guide for Hydroponics (Oklahoma State Extension)",
+    "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics.html"
+   },
+   {
+    "title": "Fungus Gnats and Shore Flies (UW-Madison Extension)",
+    "url": "https://hort.extension.wisc.edu/articles/fungus-gnats-and-shore-flies/"
+   },
+   {
+    "title": "Water Quality FAQs (Pasadena Water and Power)",
+    "url": "https://pwp.cityofpasadena.net/waterqualityfaqs/"
+   },
+   {
+    "title": "TPS Nutrients Liquid Plant Food for AeroGarden, 8 oz (Walmart listing)",
+    "url": "https://www.walmart.com/ip/Liquid-Plant-Food-for-use-in-AeroGarden-IDOO-and-Hydroponic-Growing-Systems-Liquid-Fertilizer-8-oz-250mL/3543671952"
+   },
+   {
+    "title": "TPS Liquid Plant Food for AeroGarden, 8 fl oz/250 mL (eBay listing, 1 tsp/gal)",
+    "url": "https://www.ebay.com/itm/177825090748"
+   }
+  ]
+ }
+}

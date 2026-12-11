@@ -1,0 +1,251 @@
+{
+  "name": "Daikon",
+  "variety": null,
+  "category": "vegetable",
+  "location": "Raised bed",
+  "quantity": null,
+  "method": "direct-sow",
+  "plan": {
+    "sowDate": "2026-12-03",
+    "transplantDate": null
+  },
+  "profile": {
+    "summary": "Daikon in Pasadena is a cool-season root that needs deep, loose, evenly moist soil and should do its growing between fall and early spring, while days are short and highs stay under about 80 F. A 3 December sowing is inside the local radish sowing months but later than the September-October slot UC sources prefer for daikon, so expect slow winter growth and pull the roots before spring warmth and lengthening days push the plants to flower.",
+    "seedPrep": null,
+    "sowing": "Sow direct, 1/2 inch deep (sources range 1/4 to 3/4 inch). Either drop 2 seeds every 5 inches or sow about 1 inch apart in the row. Thin when seedlings are about 1 inch tall to one plant every 4-6 inches (up to 8 inches for the largest types). Seed sprouts in soil above 40 F; 65-85 F is the ideal range, so December soil is on the slow side. Do not transplant; eat the thinnings.",
+    "germination": {
+      "days": [
+        3,
+        10
+      ],
+      "soilTempF": [
+        40,
+        85
+      ],
+      "notes": "Seed houses give 3-6 days (Baker Creek) and 5-10 days (Botanical Interests), with 65-85 F soil as ideal and 40 F as the floor. Cool December soil puts emergence toward the long end of the range or a little past it. Keep the top inch moist and uncrusted until seedlings are up; rain usually does this in a wet spell. Seedlings are the stage most exposed to slugs, snails, flea beetles and downy mildew. Resow gaps if nothing shows after about two weeks."
+    },
+    "indoorWeeks": null,
+    "hardenOffDays": null,
+    "windows": [
+      {
+        "type": "direct-sow",
+        "start": "09-01",
+        "end": "03-31"
+      }
+    ],
+    "daysToMaturity": {
+      "days": [
+        50,
+        70
+      ],
+      "from": "sow"
+    },
+    "harvestWeeks": 3,
+    "harvestNotes": "Catalog days from sowing: Minowase 40-50, Miyashige 50-60, April Cross 60; UC sources give 40-70 or 60-70 days and UC Master Gardeners of Sonoma give 6-10 weeks. For this sowing that means first checks from late January, more likely February because winter growth is slow. Roots are ready when the shoulders push up out of the soil and have reached the variety's width (2-3 inches for Miyashige, about 2.5 inches for April Cross); they can be pulled smaller at any size. Roots hold in the ground only for short periods in cool weather; left too long they turn woody, pithy, cracked and hotter. Cut tops to about 2 inches, wash, and refrigerate in a bag; home refrigerator life is roughly a few weeks to a month (commercial storage at 32 F and 95% humidity is 6-10 weeks or longer). Greens and thinnings are edible raw or cooked.",
+    "harvestSeason": null,
+    "harvest": {
+      "steps": [
+        "Water the day before if the bed is dry so the soil releases the root.",
+        "Push a digging fork straight down a few inches to the side of the root, as deep as the root is long, and lever gently to loosen the soil; do not pry against the root.",
+        "Grip the leaves where they join the root and lift straight up while the other hand steadies the shoulder; if it resists, loosen deeper instead of pulling harder.",
+        "Cut the tops to about 2 inches above the crown, wash, and refrigerate roots and greens separately."
+      ],
+      "firstCutWhen": "Shoulders showing above the soil and about 2 inches or more across, from roughly 50 days after sowing (late January at the earliest for a 3 December sowing).",
+      "takeAtMost": "Each plant is a single harvest; pull the largest roots first and leave the rest to size up.",
+      "regrowDays": null,
+      "maxCuts": 1,
+      "replaceWhen": "A flower stalk starts to rise from the centre, or pulled roots are pithy, woody or cracked. Clear the whole sowing at that point."
+    },
+    "succession": {
+      "everyDays": 14,
+      "notes": "Resow a short row every 10-14 days for a steady supply (Botanical Interests suggests every 10 days for winter radish; UC IPM recommends successive crops). Best daikon sowings here are September-October. Radish sowing months for inland Southern California run through March, but for daikon the later winter sowings mature into longer, warmer days and are the ones most likely to bolt, so treat January-February sowings as a risk unless the seed is a slow-bolting type such as April Cross, and stop by the end of March."
+    },
+    "fertilizer": [
+      {
+        "label": "Optional light side-dress",
+        "product": "Balanced or low-nitrogen vegetable fertilizer (for example a 5-10-10 type)",
+        "amount": "Light application at or under the label rate, banded 4-6 inches from the row and watered in. Skip it if the bed was composted before sowing and the leaves are a healthy green.",
+        "start": "germination",
+        "offsetDays": 21,
+        "everyDays": 28,
+        "until": "harvest-start",
+        "notes": "UC IPM suggests side-dressing once plants are 3-4 inches tall and then lightly every 3-4 weeks, and says nitrogen is usually the only nutrient needed where organic matter was added. Other sources say no extra feeding in fertile soil: surplus nitrogen grows tops at the expense of roots and encourages aphids. Avoid fresh manure, which also draws cabbage maggot flies. The 21-day offset is an estimate of when plants reach 3-4 inches. No source gave an alkaline-soil adjustment."
+      }
+    ],
+    "water": "Keep the whole root zone evenly moist from sowing to harvest; aim for about 1 inch of water a week from rain plus drip, or one thorough soak a week when it has not rained. Dry spells give small, hot, woody roots, swings between dry and wet split them, and constant excess water grows leaves instead of root. In winter, irrigation is reduced rather than stopped: keep the soil just moist, skip drip cycles after rain, and check under the wood-chip mulch about an inch down before watering. Drip keeps foliage dry, which also discourages downy mildew, slugs and snails.",
+    "watering": [
+      {
+        "start": "12-01",
+        "end": "02-28",
+        "everyDays": 7,
+        "amount": "About 1 inch a week including rain; one deep drip soak if no rain fell",
+        "notes": "Skip after rain. Keep the surface moist until seedlings are up. Interval is a starting point; adjust by checking soil an inch down."
+      },
+      {
+        "start": "03-01",
+        "end": "04-15",
+        "everyDays": [
+          4,
+          7
+        ],
+        "amount": "About 1 inch a week, split across cycles as weather warms",
+        "notes": "Applies only to roots still in the ground or later sowings. Interval range is an estimate, not from a source."
+      }
+    ],
+    "sun": "Full sun; UC IPM gives a minimum of 4-6 hours of direct sun a day. In winter, give it the sunniest part of the bed.",
+    "spacing": "Final spacing 4-6 inches between plants (up to 8 inches for the largest types), rows 12-18 inches apart. Long white types reach 12-18 inches (Minowase up to 24 inches), so the bed needs a foot or more of loose soil; mound soil over exposed shoulders to keep them from greening.",
+    "soil": "Deep, loose, well-drained sandy loam or soil high in organic matter, free of rocks and clods, loosened a foot or more for long roots; compacted or stony soil gives short or forked roots. Target pH from sources: 5.8-6.8 (Johnny's), 6.0-6.5 (UC IPM), 6-7 (University of Minnesota). Pasadena soil and tap water are above that range; finished compost in the raised bed is the practical buffer. Use well-rotted compost only, no fresh manure.",
+    "frostTenderBelowF": 28,
+    "heatStressAboveF": 80,
+    "pests": [
+      "Slugs and snails (most likely problem in a cool, rainy autumn; seedlings are most at risk): clear boards, debris and weeds where they hide, keep to drip, hand-pick at night with a flashlight, set a board raised about 1 inch as a trap and scrape it daily. Copper tape around the bed rim is a physical barrier. Iron phosphate bait, scattered thinly, is the last step; avoid metaldehyde.",
+      "Flea beetles (tiny pits and shot-holes in leaves; matters mainly on seedlings): clean up crop debris, and cover the sowing with floating row cover until plants have about six leaves. Older plants outgrow the damage. UC IPM says insecticides are normally unnecessary.",
+      "Bagrada bug and harlequin bug (stink bugs that leave pale starburst or blotchy feeding marks; bagrada peaks in late summer and fall and hides during cold months, so risk for a December sowing is low until spring warmth above about 75 F): pull wild mustard and other mustard-family weeds, remove old brassica plants, hand-pick bugs and egg clusters or knock them onto a sheet. Fine-mesh row cover with buried edges, put on before bugs arrive, is the most reliable control. UC IPM does not recommend insecticides for stink bugs in gardens.",
+      "Cabbage maggot (larvae tunnel in the root): avoid manure and over-rich soil, cover the seedbed with row cover so flies cannot lay eggs, pull and discard infested plants. Pesticides do not work once roots are infested.",
+      "Aphids, including cabbage aphid (clusters on leaf undersides and in the crown): keep nitrogen low, knock them off with a strong stream of water early in the day, leave lady beetles, lacewings, syrphid larvae and parasitic wasps alone, and control ants. Insecticidal soap or oil with thorough coverage is the last resort.",
+      "Downy mildew (yellow patches turning brown, white fuzz under leaves; favored by cool, wet weather and worst on seedlings): thin on time for air movement, keep leaves dry with drip, let the surface dry between irrigations, remove infected leaves and old brassica debris.",
+      "Bolting, pithy, cracked or hot roots (not a pest): caused by heat above about 80 F, lengthening days, dry or uneven soil, crowding and leaving roots in too long. Thin on time, water evenly, and harvest promptly."
+    ],
+    "companions": [],
+    "avoidNear": [],
+    "notes": "Variety is unconfirmed (gardener said only 'daikon'). Common long white types differ: Minowase 40-50 days, roots to about 24 inches; Miyashige 50-60 days, 12-18 inches long by 2-3 inches wide, sold as a fall type for late-summer sowing; April Cross (hybrid) about 60 days, about 16 by 2.5 inches, described as very slow to bolt. If the seed packet can be found, replace the 50-70 day range with its figure. Sowing window: UC Master Gardeners of San Diego list radish for inland areas September-March; the Los Angeles County monthly tips list radishes for sowing every month September-April including December, and not in May; UC IPM lists the South Coast as all year; the Ventura schedule (Sunset zones 23-24, coastal) rates October-May optimal. None of these calendars lists daikon separately. Daikon-specific UC pages (UC Small Farms, Santa Clara and Sonoma Master Gardeners) prefer September-October or late summer to early autumn, so 3 December is inside the radish window but late for daikon. Bolting triggers: UC IPM says radish does best at 50-70 F with 10-12 hours of daylight and commonly bolts above 80 F; UC Master Gardeners of Santa Clara say spring-grown daikon bolts more because of warmth and longer days; a Japanese study attributes premature bolting of autumn-type daikon grown through winter and spring to cold exposure in early growth followed by long days. Rotation: do not follow or precede with other cabbage-family crops in the same soil; UC Master Gardeners of Sonoma advise rotating cabbage-family beds every 2-3 years. Frost: radish is rated tolerant of light freezes of about 28-32 F and hard frost damages daikon, so Pasadena's rare light frosts need no protection. Unverified: how much longer than catalog days a December sowing takes in Pasadena; the LA County tips say overwintering crops grow slowly but give no figure, so 50-70 days is a minimum and 70-90 days is plausible. Unverified: whether Pasadena's 40s F nights are cold enough, for long enough, to vernalize this sowing; the practical rule is to harvest by about mid-March, before days pass 12 hours and highs reach 80 F. Unverified: harvestWeeks of 3 is an estimate; sources say only that roots hold in the ground for short periods. Unverified: watering intervals in days and the 21-day fertilizer offset are estimates. Unverified: no source consulted described specific effects of alkaline soil or hard water on daikon or a correction for it. Unverified: Minowase and April Cross figures come from single seed-house pages; Kitazawa/True Leaf gave no sowing depth, spacing or season for April Cross, and Territorial Seed was not found. Unverified: companions and avoidNear left empty because no extension source gave companion-planting evidence.",
+    "sources": [
+      {
+        "title": "Cultural Tips for Growing Radish / Home and Landscape / UC Statewide IPM Program (UC IPM)",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-radish/"
+      },
+      {
+        "title": "Radish / Home and Landscape / UC Statewide IPM Program (UC IPM)",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/radish/index.html"
+      },
+      {
+        "title": "Vegetable Garden Planting Guide for San Diego County | UC Master Gardeners of San Diego County",
+        "url": "https://ucanr.edu/site/uc-master-gardeners-san-diego-county/article/vegetable-garden-planting-guide-san-diego-county"
+      },
+      {
+        "title": "Southern California Vegetable Planting Schedule | UC Master Gardeners of Ventura County",
+        "url": "https://ucanr.edu/site/uc-master-gardeners-ventura-county/article/southern-california-vegetable-planting-schedule"
+      },
+      {
+        "title": "Garden Tips for Los Angeles County | Los Angeles County",
+        "url": "https://ucanr.edu/county/los-angeles-county/garden-tips-los-angeles-county"
+      },
+      {
+        "title": "September Gardening Tips for Los Angeles County Residents",
+        "url": "https://ucanr.edu/sites/default/files/2011-11/131776.pdf"
+      },
+      {
+        "title": "October Gardening Tips for Los Angeles County Residents",
+        "url": "https://ucanr.edu/sites/default/files/2011-11/131777.pdf"
+      },
+      {
+        "title": "November Gardening Tips for Los Angeles County Residents",
+        "url": "https://ucanr.edu/sites/default/files/2011-11/131779.pdf"
+      },
+      {
+        "title": "December Gardening Tips for Los Angeles County Residents",
+        "url": "https://ucanr.edu/sites/default/files/2011-11/131781.pdf"
+      },
+      {
+        "title": "January Gardening Tips for Los Angeles County Residents",
+        "url": "https://ucanr.edu/sites/default/files/2011-11/131733.pdf"
+      },
+      {
+        "title": "February Gardening Tips for Los Angeles County Residents",
+        "url": "https://ucanr.edu/sites/default/files/2011-11/131735.pdf"
+      },
+      {
+        "title": "March Gardening Tips for Los Angeles County Residents",
+        "url": "https://ucanr.edu/sites/default/files/2011-11/131736.pdf"
+      },
+      {
+        "title": "April Gardening Tips for Los Angeles County Residents",
+        "url": "https://ucanr.edu/sites/default/files/2011-11/131737.pdf"
+      },
+      {
+        "title": "May Gardening Tips for Los Angeles County Residents",
+        "url": "https://ucanr.edu/sites/default/files/2011-11/131763.pdf"
+      },
+      {
+        "title": "Growing Daikon Successfully",
+        "url": "https://www.ucanr.edu/node/131029"
+      },
+      {
+        "title": "Daikon (UC Master Gardeners of Santa Clara County)",
+        "url": "https://www.ucanr.edu/node/157904/printable/print"
+      },
+      {
+        "title": "growing rashes in your home garden (UC Master Gardener Program of Sonoma County; title as shown on the page)",
+        "url": "https://ucanr.edu/node/125013"
+      },
+      {
+        "title": "Growing Daikon/Korean & Specialty Radishes | Johnny's Selected Seeds",
+        "url": "https://johnnyseeds.com/growers-library/vegetables/radishes/daikon-radishes-key-growing-information.html"
+      },
+      {
+        "title": "Miyashige - Daikon Radish Seeds | Johnny's Selected Seeds",
+        "url": "https://www.johnnyseeds.com/vegetables/radishes/daikon-korean-radishes/miyashige-radish-seed-625.html"
+      },
+      {
+        "title": "Miyashige White Daikon Radish Seeds – Botanical Interests",
+        "url": "https://www.botanicalinterests.com/products/miyashige-white-daikon-radish-seeds"
+      },
+      {
+        "title": "Radish: Sow and Grow Guide – Botanical Interests",
+        "url": "https://www.botanicalinterests.com/blogs/learn/radish-sow-and-grow-guide"
+      },
+      {
+        "title": "Radish Seeds - April Cross - Hybrid (Kitazawa Seed Company)",
+        "url": "https://kitazawaseed.com/products/radish-seeds-april-cross-hybrid"
+      },
+      {
+        "title": "Japanese Minowase Daikon Radish Seeds | Baker Creek Heirloom Seeds",
+        "url": "https://www.rareseeds.com/products/radish-japanese-minowase-daikon"
+      },
+      {
+        "title": "Growing radishes in home gardens | UMN Extension",
+        "url": "https://extension.umn.edu/vegetables/growing-radishes"
+      },
+      {
+        "title": "Fall Frost Tolerance of Common Vegetables (SDSU Extension)",
+        "url": "https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables"
+      },
+      {
+        "title": "Radish: Maturity and Quality (UC Davis Postharvest Research and Extension Center)",
+        "url": "https://postharvest.ucdavis.edu/node/8151"
+      },
+      {
+        "title": "Effect of Gibberellin Biosynthesis Inhibitor on Prevention of Precocious Bolting and Flowering in Japanese Radish (Raphanus sativus L.), JARQ 37(3)",
+        "url": "https://www.jircas.go.jp/sites/default/files/publication/jarq/37-03-05_0.pdf"
+      },
+      {
+        "title": "Flea Beetles / Home and Landscape / UC Statewide IPM Program (UC IPM)",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/flea-beetles/"
+      },
+      {
+        "title": "Cabbage Maggot / Home and Landscape / UC Statewide IPM Program (UC IPM)",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/cabbage-maggot/"
+      },
+      {
+        "title": "Bagrada Bug / Home and Landscape / UC Statewide IPM Program (UC IPM)",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/bagrada-bug/"
+      },
+      {
+        "title": "Harlequin Bug / Home and Landscape / UC Statewide IPM Program (UC IPM)",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/harlequin-bug/"
+      },
+      {
+        "title": "Aphids / Home and Landscape / UC Statewide IPM Program (UC IPM)",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/aphids/"
+      },
+      {
+        "title": "Snails and Slugs / Home and Landscape / UC Statewide IPM Program (UC IPM)",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/snails-and-slugs/"
+      },
+      {
+        "title": "Downy Mildew on Cole Crops / Home and Landscape / UC Statewide IPM Program (UC IPM)",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/downy-mildew-on-cole-crops/"
+      }
+    ]
+  }
+}
